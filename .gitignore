@@ -1,0 +1,25 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key
+credentials.json
+
+# Colab/Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log

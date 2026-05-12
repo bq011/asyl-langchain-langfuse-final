@@ -1,0 +1,7 @@
+﻿# Финальные пины для финального проекта (Colab notebook)
+langchain==0.3.27
+langchain-openai==0.3.32
+langchain-core==0.3.78
+langfuse==3.14.6
+gradio
+openai
